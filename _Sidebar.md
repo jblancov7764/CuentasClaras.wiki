@@ -1,2 +1,12 @@
 #### Modelo Conceptual
-#### Modelo Conceptual
+* Modelo conceptual Joan Blanco
+* Modelo conceptual Juan Daza
+* Modelo conceptual unificado
+#### Historias de Usuario
+* Historias de usuario Joan Blanco
+* Historias de usuario Juan Daza
+* Listado de Historias de usuario
+#### Diseño
+* Diseño UML de la solución
+#### Glosario
+* Glosario
