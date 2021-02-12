@@ -7,6 +7,6 @@
 * [Historias de usuario Juan Daza](Historias-de-usuario-Juan-Daza)
 * [Listado de Historias de usuario](Listado-de-Historias-de-usuario)
 #### Diseño
-* [Diseño UML de la solución]
+* [Diseño UML de la solución](Diseño-UML-de-la-solución)
 #### Glosario
 * [Glosario]
