@@ -1,5 +1,5 @@
 #### Modelo Conceptual
-* [Modelo conceptual Joan Blanco] (Modelo-conceptual-Joan-Blanco)
+* [Modelo conceptual Joan Blanco](Modelo-conceptual-Joan-Blanco)
 * Modelo conceptual Juan Daza
 * Modelo conceptual unificado
 #### Historias de Usuario
