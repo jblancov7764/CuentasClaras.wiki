@@ -3,7 +3,7 @@
 * [Modelo conceptual Juan Daza](Modelo-conceptual-Juan-Daza)
 * [Modelo conceptual unificado](Modelo-conceptual-unificado)
 #### Historias de Usuario
-* [Historias de usuario Joan Blanco]
+* [Historias de usuario Joan Blanco](Historias-de-usuario-Joan-Blanco)
 * [Historias de usuario Juan Daza]
 * [Listado de Historias de usuario]
 #### Diseño
